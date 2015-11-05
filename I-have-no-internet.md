@@ -12,4 +12,11 @@ If you just have one device and put into monitoring mode. Well, then read the qu
 > * save packets to a file on a network file server;
 > etc..
 
+So all you need to do is type:
+* `sudo ./monitor.sh <device-name> up`
+
+***
+
 ### My device failed to set to monitor mode
+
+monitorSH will check if the change took effect and your device is in monitor mode. If the change was not successful it will change the mode back to default ( managed ). In addition monitorSH tries to connect to the internet ( stackoverflow ). If this fails you are asked, if monitorSH should restart your network-manager. After restarting the network-manager, you should have access to the internet again.
