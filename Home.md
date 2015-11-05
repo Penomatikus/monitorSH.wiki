@@ -19,9 +19,4 @@ Functions in development:
   
 ***
 
-## How to use
-
-After downloading this script via git or simply by copy and paste, open a terminal and open the dictionary, where the file is stored.
-
-
 ------------------------ UNDER CONSTRUCTION ------------------------------------
