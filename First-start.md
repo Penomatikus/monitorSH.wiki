@@ -17,11 +17,11 @@ Your best bet would be, to let monitorSH figure out the name/s. Just simply star
 Starting monitorSH with wrong device-name: `sudo ./monitor.sh thisIsNotADeviceName`
 ![Example: Device not found](http://i.imgur.com/xLb14Ez.png)
 
-However you could also use: 
+However you could also use the following commands:
 
 You can simply enter the following command to get your current wifi-card names:
 * `ifconfig | egrep -o '^w([a-zA-Z]|[0-9])*`
 
-Your second choice would be the following command, printing all information about your network devices:
+In case your card starts not with `w` or `W` ( e.g. eth1 ) use the following command. It will print all information about your network devices. Figure out witch of them is your wifi-device and use its name for the first argument:
 * `ifconfig`
 
