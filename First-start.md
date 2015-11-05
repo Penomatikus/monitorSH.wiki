@@ -12,7 +12,7 @@ Starting monitorSH:
 
 ## How can I figure out the name of my wifi card?
 
-Your best bet would be, to let monitorSH figure out the name/s. Just simply start monitorSH and use as first argument anything you want. It will search for this device name. However if this name is not available it prints suggestions for you, which card you could mean and or wants to use. 
+Your best bet would be, to let monitorSH figure out the name/s. Just simply start monitorSH and use as first argument anything you want. It will search for this device name. However if this name is not available it prints suggestions for you, which card you could mean and/or you want to use. 
 
 Starting monitorSH with wrong device-name: `sudo ./monitor.sh thisIsNotADeviceName`
 ![Example: Device not found](http://i.imgur.com/xLb14Ez.png)
